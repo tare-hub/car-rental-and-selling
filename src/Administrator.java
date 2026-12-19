@@ -1,9 +1,4 @@
 
-/**
- * @author hp
- * @version 1.0
- * Manually modified for Reverse Engineering
- */
 public class Administrator {
 
     private Integer adminID;
