@@ -1,8 +1,4 @@
-/**
- * @author hp
- * @version 1.0
- * Manually modified for Reverse Engineering
- */
+
 public class Vehicle {
 
     private Double dailyRate;
