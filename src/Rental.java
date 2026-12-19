@@ -1,11 +1,6 @@
 
 import java.util.Date;
 
-/**
- * @author hp
- * @version 1.0
- * Manually modified for Reverse Engineering
- */
 public class Rental {
 
     private Date endDate;
